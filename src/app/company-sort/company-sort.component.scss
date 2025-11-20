@@ -1,0 +1,26 @@
+.company-sort {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+
+  &__label {
+    font-size: 1rem;
+    color: var(--color-text-main);
+  }
+
+  &__select {
+    padding: 5px 12px;
+    border-radius: 4px;
+    border: 1px solid var(--color-border);
+    font-size: 1rem;
+    background: var(--color-bg-card);
+    min-width: 160px;
+    outline: none;
+    transition: border .2s;
+
+    &:focus {
+      border-color: var(--color-border-focus);
+    }
+  }
+}

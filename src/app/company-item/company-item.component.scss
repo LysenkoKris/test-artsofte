@@ -1,0 +1,54 @@
+.company-item {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 16px;
+  border-radius: 8px;
+  background: var(--color-bg-main);
+  border: 1px solid var(--color-shadow);
+  gap: 16px;
+  cursor: pointer;
+  box-shadow: 10px 10px 12px var(--color-shadow);
+
+  &__logo-wrapper {
+    flex-shrink: 0;
+    margin: 0; 
+    display: flex;
+    align-items: center;
+  }
+
+  &__logo {
+    width: 64px;
+    height: 64px;
+    border-radius: 6px;
+    object-fit: cover;
+    background: var(--color-bg-light);
+    display: block;
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  &__title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin: 0;
+    color: var(--color-text-main);
+  }
+
+  &__info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  &__industry,
+  &__type {
+    font-size: 1rem;
+    color: var(--color-text-main);
+  }
+}

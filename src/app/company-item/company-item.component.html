@@ -1,0 +1,19 @@
+<article class="company-item" [routerLink]="['/detail', company.id]" tabindex="0" aria-label="Подробнее о компании">
+  <figure class="company-item__logo-wrapper">
+    <img
+      class="company-item__logo"
+      [src]="company.logo || defaultLogo"
+      (error)="onImgError($event)"
+      alt="Логотип {{ company.business_name }}"
+    />
+  </figure>
+  <div class="company-item__content">
+    <h3 class="company-item__title">
+      {{ company.suffix }} "{{ company.business_name }}"
+    </h3>
+    <div class="company-item__info">
+      <span class="company-item__industry">Вид деятельности: {{ company.industry || '—' }}</span>
+      <span class="company-item__type">Тип: {{ company.type || '—' }}</span>
+    </div>
+  </div>
+</article>

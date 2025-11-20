@@ -1,0 +1,19 @@
+<form [formGroup]="filterForm" class="company-filter">
+  <input
+    type="text"
+    formControlName="name"
+    class="company-filter__input"
+    placeholder="Поиск по названию"
+    autocomplete="off"
+  />
+
+  <select formControlName="type" class="company-filter__select">
+    <option value="">Тип компании</option>
+    <option *ngFor="let t of types" [value]="t">{{ t }}</option>
+  </select>
+
+  <select formControlName="industry" class="company-filter__select">
+    <option value="">Вид деятельности</option>
+    <option *ngFor="let i of industries" [value]="i">{{ i }}</option>
+  </select>
+</form>

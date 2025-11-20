@@ -1,0 +1,11 @@
+<app-company-sort (sort)="onSort($event)"></app-company-sort>
+<app-company-filter
+  [types]="types"
+  [industries]="industries"
+  (filter)="onFilter($event)">
+</app-company-filter>
+<ul class="company-list__grid">
+  <li *ngFor="let company of filteredCompanies" class="company-list__item">
+    <app-company-item [company]="company"></app-company-item>
+  </li>
+</ul>

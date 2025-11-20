@@ -1,0 +1,32 @@
+<section class="company-detail" *ngIf="company">
+  <figure class="company-detail__logo-block">
+    <img
+      class="company-detail__logo"
+      [src]="company.logo"
+      alt="Логотип {{ formattedName }}"
+      width="96"
+      height="96"
+    />
+  </figure>
+  <h2 class="company-detail__title">
+    {{ formattedName }}
+  </h2>
+  <div class="company-detail__info">
+    <p class="company-detail__field">
+      <span class="company-detail__label">Вид деятельности:</span>
+      <span>{{ company.industry || "—" }}</span>
+    </p>
+    <p class="company-detail__field">
+      <span class="company-detail__label">Слоган:</span>
+      <span>{{ company.catch_phrase || "—" }}</span>
+    </p>
+    <p class="company-detail__field">
+      <span class="company-detail__label">Телефон:</span>
+      <span>{{ company.phone_number || "—" }}</span>
+    </p>
+    <p class="company-detail__field">
+      <span class="company-detail__label">Адрес:</span>
+      <span>{{ company.full_address || "—" }}</span>
+    </p>
+  </div>
+</section>

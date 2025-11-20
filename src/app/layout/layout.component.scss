@@ -1,0 +1,33 @@
+.layout {
+  padding: 40px 60px;
+}
+
+.nav {
+    display: flex;
+    gap: 18px;
+    padding: 14px 0;
+    justify-content: center;
+}
+.nav-btn {
+  background: #eef1f3;
+  color: #222;
+  font-size: 1rem;
+  padding: 8px 22px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+  font-family: inherit;
+
+  &:hover {
+    background: var(--color-bg-hover);
+    color: var(--color-primary-hover);
+  }
+
+  &--active {
+  background: var(--color-primary);
+  color: var(--color-text-light);
+  font-weight: 600;
+  box-shadow: 0 2px 12px var(--color-shadow);
+}
+}

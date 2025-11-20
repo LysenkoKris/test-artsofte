@@ -1,0 +1,13 @@
+<div class="company-sort">
+  <label for="sortField" class="company-sort__label">Сортировать по:</label>
+  <div>
+</div>
+  <select
+    id="sortField"
+    class="company-sort__select"
+    [value]="sortField"
+    (change)="onSelect($event)"
+  >
+    <option *ngFor="let f of sortFields" [value]="f.value">{{ f.label }}</option>
+  </select>
+</div>

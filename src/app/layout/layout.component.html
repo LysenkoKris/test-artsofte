@@ -1,0 +1,27 @@
+<div class="layout">
+  <nav class="nav" aria-label="Основная навигация">
+  <button
+    type="button"
+    class="nav-btn"
+    routerLink="/list"
+    routerLinkActive="nav-btn--active"
+    [routerLinkActiveOptions]="{ exact: true }"
+  >
+    Компании
+  </button>
+  <button
+    type="button"
+    class="nav-btn"
+    routerLink="/map"
+    routerLinkActive="nav-btn--active"
+    [routerLinkActiveOptions]="{ exact: true }"
+  >
+    Карта
+  </button>
+</nav>
+
+
+  <main class="layout__content">
+    <router-outlet></router-outlet>
+  </main>
+</div>
